@@ -1,4 +1,4 @@
-# Welcome to the vueJavaTest wiki!
+# Wiki
 ## Documents
 ### Ideas
 1. Blockchain technology applications in power distribution systems:
